@@ -37,7 +37,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
         <div className="bg-linear-to-r from-[#0B4EA2] to-[#083B7E] px-6 py-5 text-white flex items-center justify-between">
           <div>
             <span className="text-[11px] font-bold uppercase tracking-wider text-sky-200">
-              Vinayakam Dental Clinic
+              Ragini  Dental Clinic
             </span>
             <h3 className="text-xl font-extrabold">
               {confirmedBooking ? 'Appointment Confirmed!' : 'Schedule Your Dental Visit'}

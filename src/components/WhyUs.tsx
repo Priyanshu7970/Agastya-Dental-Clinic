@@ -6,10 +6,10 @@ export const WhyUsSection: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center space-y-3 mb-14">
           <span className="inline-block px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-red-50 text-[#D92626] border border-red-200/70">
-            The Vinayakam Standard
+            The RaginiStandard
           </span>
           <h2 className="text-3xl sm:text-4xl font-black text-slate-950 tracking-tight">
-            Why Families Trust Vinayakam Dental Clinic
+            Why Families Trust RaginiDental Clinic
           </h2>
           <p className="text-slate-600 text-base sm:text-lg">
             Combining hospital-grade infection control, 3D digital precision, and transparent

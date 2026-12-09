@@ -51,7 +51,7 @@ export const Hero: React.FC<HeroSectionProps> = ({
             </h1>
 
             <p className="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
-              Welcome to <strong className="font-bold text-slate-900">Vinayakam Dental Clinic</strong>
+              Welcome to <strong className="font-bold text-slate-900">Ragini Dental Clinic</strong>
               —where 3D intraoral scanners, single-sitting painless root canals, and European
               Class-B sterilization come together for stress-free family care.
             </p>

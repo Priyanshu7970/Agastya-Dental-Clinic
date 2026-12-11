@@ -4,15 +4,16 @@ import React from 'react';
 // 1. SINGLE SOURCE OF TRUTH (Edit here only)
 // ==========================================
 const BRAND_CONFIG = {
-  logoSrc: '/logo.svg', // Put your image path here
+  logoSrc: '/logo.png', // Put your Agastya Dental Clinic logo path here
   logoContainsText: true, // Set false if using an icon-only image so text renders beside it
-  name: 'RAGINI',
+  name: 'AGASTYA',
   subtitle: 'DENTAL CLINIC',
   tagline: 'Dental Surgeon',
 };
 
 export interface LogoProps {
   className?: string;
+  imgClassName?: string;
   compact?: boolean;
   logoSrc?: string;
   logoContainsText?: boolean;
@@ -23,6 +24,7 @@ export interface LogoProps {
 
 export const Logo: React.FC<LogoProps> = ({
   className = '',
+  imgClassName = '',
   compact = false,
   logoSrc = BRAND_CONFIG.logoSrc,
   logoContainsText = BRAND_CONFIG.logoContainsText,
@@ -31,32 +33,35 @@ export const Logo: React.FC<LogoProps> = ({
   tagline = BRAND_CONFIG.tagline,
 }) => {
   const fullLabel = `${name} ${subtitle} ${tagline}`.trim();
+  const isFillContainer = className.includes('w-full') || className.includes('h-full');
+
+  const defaultImageSize = isFillContainer
+    ? 'w-full h-full'
+    : logoContainsText
+    ? compact
+      ? 'h-10 sm:h-11 w-auto rounded-xl'
+      : 'h-12 sm:h-14 w-auto rounded-2xl'
+    : compact
+    ? 'h-9 w-auto rounded-lg'
+    : 'h-11 sm:h-12 w-auto rounded-xl';
 
   return (
     <div className={`inline-flex items-center gap-3 select-none ${className}`}>
       <img
         src={logoSrc}
         alt={`${fullLabel} Logo`}
-        className={
-          logoContainsText
-            ? compact
-              ? 'h-10 sm:h-11 w-auto rounded-xl object-contain shrink-0'
-              : 'h-12 sm:h-14 w-auto rounded-2xl object-contain shrink-0'
-            : compact
-            ? 'h-9 w-auto rounded-lg object-contain shrink-0'
-            : 'h-11 sm:h-12 w-auto rounded-xl object-contain shrink-0'
-        }
+        className={`${defaultImageSize} object-contain shrink-0 ${imgClassName}`}
       />
 
       {!logoContainsText && (
         <div className="flex flex-col leading-none">
           <span
-            className={`font-extrabold tracking-tight text-[#0A1D37] ${
+            className={`font-extrabold tracking-tight text-[#0B3B60] ${
               compact ? 'text-lg sm:text-xl' : 'text-xl sm:text-2xl'
             }`}
             style={{ letterSpacing: '-0.02em' }}
           >
-            {name} <span className="text-[#0097B2] font-bold">{subtitle}</span>
+            {name} <span className="text-[#68B044] font-bold">{subtitle}</span>
           </span>
           {tagline && (
             <span
